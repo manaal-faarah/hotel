@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safari Hotel Garowe</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        /* Navigation */
+        header {
+            background: #102b35;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #d9ad63;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #d9ad63;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 550px;
+            background:
+            linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 19px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #d9ad63;
+            color: #102b35;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        /* About */
+        .about {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .about h2, .rooms h2 {
+            color: #102b35;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            color: #555;
+            line-height: 1.8;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        /* Rooms */
+        .rooms {
+            padding: 50px 8%;
+            text-align: center;
+            background: white;
+        }
+
+        .room-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .room {
+            background: #f5f5f5;
+            width: 32%;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        .room img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .room h3 {
+            margin: 15px;
+            color: #102b35;
+        }
+
+        .room p {
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        /* Footer */
+        footer {
+            background: #102b35;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .hero-content h1 {
+                font-size: 32px;
+            }
+
+            .room-container {
+                flex-direction: column;
+            }
+
+            .room {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">SAFARI HOTEL</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="rooms.html">Rooms</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.php">Admin</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Safari Hotel</h1>
+            <p>Experience Comfort, Luxury and Hospitality in Garowe</p>
+            <a href="rooms.html" class="btn">Explore Our Rooms</a>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>About Our Hotel</h2>
+        <p>
+            Safari Hotel Garowe offers comfortable accommodation
+            and quality hospitality services. Our goal is to provide
+            guests with a peaceful and enjoyable experience.
+        </p>
+    </section>
+
+    <section class="rooms">
+        <h2>Our Rooms</h2>
+
+        <div class="room-container">
+
+            <div class="room">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600">
+                <h3>Single Room</h3>
+                <p>Comfortable room for one guest.</p>
+            </div>
+
+            <div class="room">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600">
+                <h3>Double Room</h3>
+                <p>Spacious room for two guests.</p>
+            </div>
+
+            <div class="room">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600">
+                <h3>Deluxe Room</h3>
+                <p>Enjoy a relaxing and luxurious stay.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Safari Hotel Garowe. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
