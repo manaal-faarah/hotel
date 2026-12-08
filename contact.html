@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nala Soo Xiriir | Contact Us</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #1f2937;
+      line-height: 1.6;
+      padding: 40px 16px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+    }
+
+    .contact-info {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-info h2 {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+    }
+
+    .contact-info p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    .info-item {
+      margin-bottom: 18px;
+    }
+
+    .info-item span {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #94a3b8;
+      margin-bottom: 4px;
+    }
+
+    .info-item strong {
+      font-weight: 500;
+      color: #ffffff;
+    }
+
+    .contact-form {
+      padding: 36px;
+    }
+
+    .contact-form h1 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #0f172a;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #374151;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #2563eb;
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+
+    .status-msg {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: #15803d;
+      display: none;
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="contact-info">
+      <div>
+        <h2>Macluumaadka Xiriirka</h2>
+        <p>Foomkan buuxi si aad noogu soo dirto su'aal, talo, ama codsi. Waxaan kugu soo jawaabi doonnaa sida ugu dhaqsaha badan.</p>
+
+        <div class="info-item">
+          <span>Cinwaanka</span>
+          <strong>Magaalada Boosaaso, Soomaaliya</strong>
+        </div>
+
+        <div class="info-item">
+          <span>Email</span>
+          <strong>info@example.com</strong>
+        </div>
+
+        <div class="info-item">
+          <span>Telefoon</span>
+          <strong>+252 90 000 0000</strong>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <span>Saacadaha Shaqada</span>
+        <strong>Sabti - Khamiis: 8:00 AM – 5:00 PM</strong>
+      </div>
+    </aside>
+
+    <main class="contact-form">
+      <h1>Noo Soo Dir Fariin</h1>
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Magacaaga Buuxa</label>
+          <input type="text" id="name" name="name" placeholder="Geli magacaaga" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Ciwaanka Email-ka</label>
+          <input type="email" id="email" name="email" placeholder="magaca@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Mawduuca</label>
+          <input type="text" id="subject" name="subject" placeholder="Maxay ku saabsan tahay fariintu?" required />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Fariinta</label>
+          <textarea id="message" name="message" placeholder="Halkan ku qor fariintaada..." required></textarea>
+        </div>
+
+        <button type="submit">Dir Fariinta</button>
+        <p class="status-msg" id="statusMsg">Mahadsanid! Fariintaada si guul leh ayaa loo diyaariyey.</p>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    const form = document.getElementById("contactForm");
+    const statusMsg = document.getElementById("statusMsg");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      statusMsg.style.display = "block";
+      form.reset();
+    });
+  </script>
+</body>
+</html>
